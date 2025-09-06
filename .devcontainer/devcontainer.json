@@ -1,0 +1,19 @@
+{
+  "name": "AK_FrontEnd Dev Container",
+  "dockerComposeFile": ["compose.yml"],
+  "service": "mcp_server",
+  "workspaceFolder": "/app",
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  "forwardPorts": [3001],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint", 
+        "esbenp.prettier-vscode",
+        "google.geminicodeassist"
+      ]
+    }
+  }
+}

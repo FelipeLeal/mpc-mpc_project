@@ -1,0 +1,8 @@
+__pychace__/
+.devcontainer/
+.idea/
+
+.gitignore
+compose.yaml
+Dockerfile
+Makefile

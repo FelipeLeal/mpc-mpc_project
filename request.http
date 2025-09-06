@@ -1,0 +1,12 @@
+POST http://localhost:3001/
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "method": "ask_gemini",
+  "params": {
+    "question": "Cuál es el propósito de este archivo y qué librerías usa?",
+    "context_files": ["./run_locally.py"]
+  },
+  "id": 1
+}
