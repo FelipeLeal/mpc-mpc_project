@@ -4,11 +4,6 @@ A small MCP (Micro-Consulting Process) server that exposes helper tools backed b
 
 This README explains how to run the server locally, in Docker, and how to use the provided Makefile targets and example request files.
 
-## Checklist
-- Create a concise README describing the project and how to run it — Done
-- Explain environment variables and security guidance — Done
-- Show examples for local run, Docker, and Makefile usage — Done
-- Include troubleshooting notes and next steps — Done
 
 ## What this project contains
 - `server.py` — fast MCP server using `FastMCP`. Provides tools such as `ask_gemini`, `reset_project_knowledge`, and `get_project_summary`.
@@ -132,7 +127,4 @@ By default the server uses `/data/project` as `CONTEXT_ROOT`. It stores a small 
 
 ---
 
-If you want, I can also:
-- add `.env.example` and update `.gitignore` to ensure secrets are never accidentally committed,
-- add a small smoke test script that posts `query.json` and asserts a non-empty response.
 
